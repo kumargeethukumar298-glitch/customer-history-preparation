@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Data loaded,Data loaded,PASS,Input checked
+T02,Missing or empty input,Missing values inspected and imputed,Imputation pipeline applied,PASS,Training-only imputation
+T03,Contract encoding,Unknown categories handled,One-hot encoding applied,PASS,Training-only encoder
